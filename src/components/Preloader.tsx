@@ -57,7 +57,7 @@ export default function Preloader() {
                 className="absolute h-14 w-14 rounded-full border-b-2 border-l-2 border-red-600/60"
               />
               <div className="h-12 w-12 rounded-2xl bg-red-600 flex items-center justify-center shadow-2xl shadow-red-600/50">
-                <span className="text-white font-black text-xl">D</span>
+                <span className="text-white font-black text-xl">N</span>
               </div>
             </div>
 

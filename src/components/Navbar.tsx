@@ -86,12 +86,9 @@ export default function Navbar({
               {brandName ? brandName.charAt(0) : 'D'}
             </div>
           )}
-          <div className="flex flex-col">
+          <div>
             <span className="font-extrabold tracking-wider text-white text-base leading-none">
               {brandName}
-            </span>
-            <span className="text-[10px] tracking-widest text-gray-400 font-semibold uppercase">
-              SOLIGRAFITAS
             </span>
           </div>
         </Link>
